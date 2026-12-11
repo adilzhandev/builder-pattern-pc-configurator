@@ -1,4 +1,27 @@
-# Builder Design Pattern — Computer Configurator
+<div align="center">
+
+# 🖥 Builder Pattern — Computer Configurator
+
+**Step-by-step construction of validated gaming and office PC configurations.**
+
+Assignment 1 · *Software Design Patterns* · Astana IT University
+
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![pattern](https://img.shields.io/badge/pattern-Builder-8A2BE2?style=for-the-badge)
+![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
+
+![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A1-Builder?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A1-Builder?style=flat-square)
+
+[What it builds](#what-it-builds) •
+[Project structure](#project-structure) •
+[Build and run](#build-and-run) •
+[Output](#output) •
+[How to use it](#how-to-use-it) •
+[UML diagram](#uml-diagram)
+
+</div>
+
+---
 
 A small Java project that shows the Builder design pattern.
 Assignment #1 for ShP-2216 (Software Design Patterns), Astana IT University.
@@ -29,8 +52,6 @@ src/
   OfficeComputerBuilder.java    builds an office PC
   ComputerDirector.java         two standard configurations
   Main.java                     demo
-docs/
-  uml/                          UML class diagram
 ```
 
 `AbstractComputerBuilder` keeps the fields and the four setters that both
@@ -92,8 +113,30 @@ new GamingComputerBuilder()
 
 ## UML diagram
 
-The class diagram is in `docs/uml/`:
+```mermaid
+classDiagram
+    direction LR
+    class ComputerBuilder {
+        <<interface>>
+        +setCpu(String) ComputerBuilder
+        +setRam(int) ComputerBuilder
+        +setStorage(String) ComputerBuilder
+        +setGpu(String) ComputerBuilder
+        +build() Computer
+    }
+    ComputerBuilder <|.. AbstractComputerBuilder
+    AbstractComputerBuilder <|-- GamingComputerBuilder
+    AbstractComputerBuilder <|-- OfficeComputerBuilder
+    ComputerDirector ..> ComputerBuilder : uses
+    GamingComputerBuilder ..> Computer : creates
+    OfficeComputerBuilder ..> Computer : creates
+    Main ..> ComputerDirector
+```
 
-- `computer-builder.puml` — PlantUML source
-- `computer-builder.svg` — the same diagram as an image
-- `uml-1.png` — PNG version
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
