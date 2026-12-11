@@ -10,7 +10,7 @@ Assignment 1 · *Software Design Patterns* · Astana IT University
 ![pattern](https://img.shields.io/badge/pattern-Builder-8A2BE2?style=for-the-badge)
 ![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
 
-![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A1-Builder?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A1-Builder?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/adilzhandev/builder-pattern-pc-configurator-?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/builder-pattern-pc-configurator-?style=flat-square)
 
 [What it builds](#what-it-builds) •
 [Project structure](#project-structure) •
